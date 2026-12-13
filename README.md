@@ -1,6 +1,6 @@
 # DataVault — Local data quality auditor
 
-A privacy-first, dependency-free CSV quality workspace. The initial implementation deliberately focuses on measurable data-quality checks instead of claiming an unbuilt enterprise security platform.
+DataVault checks CSV files for data quality issues on your device. It needs no extra software libraries.
 
 ## Run
 ```sh
